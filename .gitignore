@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+*.o
+*.out
+*.dSYM/
+
+# Generated raw logs (keep final plots in docs/)
+logs/*.csv
+*.csv
+
+# Python
+__pycache__/
+.venv/
